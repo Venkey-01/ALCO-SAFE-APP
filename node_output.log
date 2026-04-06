@@ -1,0 +1,22 @@
+node:internal/modules/cjs/loader:1404
+  throw err;
+  ^
+
+Error: Cannot find module 'react-native/package.json'
+Require stack:
+- C:\DEV PRACTICE\ALCO-SAFE-IOT-APP\[eval]
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)
+    at Function.resolve (node:internal/modules/helpers:145:19)
+    at [eval]:1:79
+    at runScriptInThisContext (node:internal/vm:209:10)
+    at node:internal/process/execution:449:12
+    at [eval]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:447:60)
+    at evalFunction (node:internal/process/execution:87:30)
+    at evalScript (node:internal/process/execution:99:3)
+    at node:internal/main/eval_string:74:3 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ 'C:\\DEV PRACTICE\\ALCO-SAFE-IOT-APP\\[eval]' ]
+}
+
+Node.js v22.17.0

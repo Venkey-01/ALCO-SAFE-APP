@@ -1,0 +1,83 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+/* Platform-specific font families */
+@media android {
+  :root {
+    --font-mono: monospace;
+    --font-rounded: normal;
+    --font-serif: serif;
+    --font-sans: normal;
+  }
+}
+
+@media ios {
+  :root {
+    --font-mono: ui-monospace;
+    --font-serif: ui-serif;
+    --font-sans: system-ui;
+    --font-rounded: ui-rounded;
+  }
+}
+
+/* AlcoSafe Theme Colors */
+@theme {
+  /* Backgrounds */
+  --color-navy: #0A0E1A;
+  --color-slate-dark: #151B2E;
+  --color-slate-border: #1E293B;
+  --color-input-bg: #1A2235;
+
+  /* Status */
+  --color-safe: #00E676;
+  --color-alert: #FF1744;
+  --color-warning: #FF9100;
+
+  /* Primary / Accent */
+  --color-accent: #2979FF;
+  --color-accent-dim: rgba(41, 121, 255, 0.1);
+
+  /* Text */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #8A9BB5;
+  --color-text-muted: #4A5568;
+
+  /* Shadows */
+  --shadow-premium: 0 4px 20px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 15px rgba(41, 121, 255, 0.3);
+}
+
+/* Glassmorphism Utilities */
+@layer utilities {
+  .glass {
+    background-color: rgba(21, 27, 46, 0.7);
+    border-width: 1px;
+    border-color: rgba(30, 41, 59, 0.5);
+    backdrop-filter: blur(10px);
+  }
+  
+  .glass-light {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+  }
+
+  .gradient-blue {
+    background-image: linear-gradient(135deg, #2979FF 0%, #00B0FF 100%);
+  }
+
+  .gradient-dark {
+    background-image: linear-gradient(180deg, #151B2E 0%, #0A0E1A 100%);
+  }
+}
+
+/* Base Body Style */
+@layer base {
+  body {
+    background-color: var(--color-navy);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+  }
+}
